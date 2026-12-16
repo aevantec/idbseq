@@ -8,8 +8,8 @@ repository.workspace = true
 homepage.workspace = true
 license.workspace = true
 readme = "README.md"
-keywords = ["sequence", "id", "counter", "redb"]
-categories = ["database-implementations"]
+keywords = ["id-generator", "sequence", "auto-increment", "file-based", "redb"]
+categories = ["database-implementations", "data-structures", "concurrency"]
 
 [dependencies]
 redb.workspace = true

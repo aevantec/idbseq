@@ -10,6 +10,16 @@
     "directory": "sdk/mcp"
   },
   "homepage": "https://aevantec.github.io/idbseq/clients/mcp",
+  "keywords": [
+    "idbseq",
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "id-generator",
+    "sequence",
+    "auto-increment",
+    "counter"
+  ],
   "type": "module",
   "engines": {
     "node": ">=20"
@@ -27,13 +37,6 @@
     "dist",
     "README.md",
     "LICENSE"
-  ],
-  "keywords": [
-    "mcp",
-    "model-context-protocol",
-    "idbseq",
-    "id",
-    "sequence"
   ],
   "scripts": {
     "build": "node scripts/clean.mjs && tsc -p tsconfig.build.json",
