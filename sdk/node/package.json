@@ -10,6 +10,19 @@
     "directory": "sdk/node"
   },
   "homepage": "https://aevantec.github.io/idbseq/clients/node",
+  "keywords": [
+    "idbseq",
+    "id-generator",
+    "sequence",
+    "auto-increment",
+    "counter",
+    "file-based",
+    "embedded",
+    "database",
+    "data-structures",
+    "concurrency",
+    "typescript"
+  ],
   "type": "module",
   "engines": {
     "node": ">=20"

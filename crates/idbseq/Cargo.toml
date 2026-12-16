@@ -8,8 +8,8 @@ repository.workspace = true
 homepage.workspace = true
 license.workspace = true
 readme = "README.md"
-keywords = ["sequence", "id", "embedded", "counter", "database"]
-categories = ["database-implementations"]
+keywords = ["id-generator", "sequence", "auto-increment", "file-based", "embedded"]
+categories = ["database-implementations", "data-structures", "concurrency"]
 
 [dependencies]
 idbseq-core.workspace = true
