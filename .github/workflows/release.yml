@@ -113,7 +113,7 @@ jobs:
         if: runner.os == 'Linux'
         # cargo-zigbuild finds zig through `python3 -m ziglang`.
         run: python3 -m pip install --user --break-system-packages "ziglang==${ZIG_VERSION}"
-      - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         if: runner.os == 'Linux'
         with:
           tool: cargo-zigbuild@0.24.1
@@ -251,7 +251,7 @@ jobs:
       - name: Install zig and cargo-zigbuild
         if: runner.os == 'Linux'
         run: python3 -m pip install --user --break-system-packages "ziglang==${ZIG_VERSION}"
-      - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         if: runner.os == 'Linux'
         with:
           tool: cargo-zigbuild@0.24.1
